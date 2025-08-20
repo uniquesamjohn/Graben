@@ -1,0 +1,24 @@
+{
+  "name": "graben-energy-website",
+  "version": "1.0.0",
+  "description": "Website for Graben Energy Nigeria Limited",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "download-images": "node download-images.js",
+    "setup": "npm run download-images && npm start"
+  },
+  "keywords": [
+    "oil",
+    "gas",
+    "energy",
+    "consulting",
+    "nigeria"
+  ],
+  "author": "Graben Energy Nigeria Limited",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

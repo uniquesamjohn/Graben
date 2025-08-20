@@ -1,0 +1,52 @@
+Starting to download images...
+Downloading logo.png from https://via.placeholder.com/200x80/0B3D91/FFFFFF?text=Graben+Energy
+Error downloading logo.png: getaddrinfo ENOTFOUND via.placeholder.com
+Downloading favicon.ico from https://via.placeholder.com/32x32/0B3D91/FFFFFF?text=GE
+Error downloading favicon.ico: getaddrinfo ENOTFOUND via.placeholder.com
+Downloading hero-bg.jpg from https://images.unsplash.com/photo-1518544866330-3b71e71f4b5c?w=1200&h=600&fit=crop&crop=edges&q=80
+Error downloading hero-bg.jpg: Failed to download image. Status code: 404
+Downloading about-image.jpg from https://images.unsplash.com/photo-1579847188804-2d57980561a9?w=600&h=400&fit=crop&crop=edges&q=80
+Error downloading about-image.jpg: Failed to download image. Status code: 404
+Downloading about-company.jpg from https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=800&h=500&fit=crop&crop=edges&q=80
+Successfully downloaded about-company.jpg
+Downloading about-hero.jpg from https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?w=1200&h=400&fit=crop&crop=edges&q=80
+Successfully downloaded about-hero.jpg
+Downloading contact-hero.jpg from https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1200&h=400&fit=crop&crop=edges&q=80
+Successfully downloaded contact-hero.jpg
+Downloading geological-hero.jpg from https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=1200&h=400&fit=crop&crop=edges&q=80
+Successfully downloaded geological-hero.jpg
+Downloading geological-services.jpg from https://images.unsplash.com/photo-1582282577230-2c6e4e7d6f97?w=800&h=500&fit=crop&crop=edges&q=80
+Error downloading geological-services.jpg: Failed to download image. Status code: 404
+Downloading biostratigraphy.jpg from https://images.unsplash.com/photo-1564325724739-bae0bd08762c?w=800&h=500&fit=crop&crop=edges&q=80
+Successfully downloaded biostratigraphy.jpg
+Downloading geotechnical.jpg from https://images.unsplash.com/photo-1581093057217-5186a5767c16?w=800&h=500&fit=crop&crop=edges&q=80
+Error downloading geotechnical.jpg: Failed to download image. Status code: 404
+Downloading risk-management-hero.jpg from https://images.unsplash.com/photo-1581094795830-58a2d7a3e35e?w=1200&h=400&fit=crop&crop=edges&q=80
+Error downloading risk-management-hero.jpg: Failed to download image. Status code: 404
+Downloading risk-management-services.jpg from https://images.unsplash.com/photo-1581092921461-7d65ca45ec1e?w=800&h=500&fit=crop&crop=edges&q=80
+Error downloading risk-management-services.jpg: Failed to download image. Status code: 404
+Downloading hsse-risk-management.jpg from https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&h=500&fit=crop&crop=edges&q=80
+Successfully downloaded hsse-risk-management.jpg
+Downloading environmental-management.jpg from https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=800&h=500&fit=crop&crop=edges&q=80
+Successfully downloaded environmental-management.jpg
+Downloading supply-chain.jpg from https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&h=500&fit=crop&crop=edges&q=80
+Successfully downloaded supply-chain.jpg
+Downloading supply-chain-hero.jpg from https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1200&h=400&fit=crop&crop=edges&q=80
+Successfully downloaded supply-chain-hero.jpg
+Downloading supply-chain-management.jpg from https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=800&h=500&fit=crop&crop=edges&q=80
+Successfully downloaded supply-chain-management.jpg
+Downloading supply-chain-process.jpg from https://images.unsplash.com/photo-1581092160607-ee22731c9c8c?w=800&h=500&fit=crop&crop=edges&q=80
+Error downloading supply-chain-process.jpg: Failed to download image. Status code: 404
+Downloading assurance-advisory.jpg from https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800&h=500&fit=crop&crop=edges&q=80
+Successfully downloaded assurance-advisory.jpg
+Downloading manpower-training.jpg from https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=500&fit=crop&crop=edges&q=80
+Successfully downloaded manpower-training.jpg
+Downloading team-member1.jpg from https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&h=300&fit=crop&crop=faces&q=80
+Successfully downloaded team-member1.jpg
+Downloading team-member2.jpg from https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=300&h=300&fit=crop&crop=faces&q=80
+Successfully downloaded team-member2.jpg
+Downloading team-member3.jpg from https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300&h=300&fit=crop&crop=faces&q=80
+Successfully downloaded team-member3.jpg
+Downloading team-member4.jpg from https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&h=300&fit=crop&crop=faces&q=80
+Successfully downloaded team-member4.jpg
+All downloads completed!
