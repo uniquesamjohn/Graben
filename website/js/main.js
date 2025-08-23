@@ -126,6 +126,24 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Initialize any sliders or carousels here if needed
     // This would typically use a library like Swiper.js or similar
+
+    // Dropdown toggle for all dropdowns (mobile)
+    document.querySelectorAll('nav ul li.dropdown').forEach(dropdown => {
+        const dropdownToggle = dropdown.querySelector('.dropdown-toggle');
+        const dropdownMenu = dropdown.querySelector('.dropdown-menu');
+        if (dropdownToggle && dropdownMenu) {
+            dropdownToggle.addEventListener('click', function(e) {
+                if (window.innerWidth <= 768) {
+                    e.preventDefault();
+                    // Hide other open dropdowns
+                    document.querySelectorAll('nav ul li.dropdown .dropdown-menu').forEach(menu => {
+                        if (menu !== dropdownMenu) menu.style.display = 'none';
+                    });
+                    dropdownMenu.style.display = dropdownMenu.style.display === 'flex' ? 'none' : 'flex';
+                }
+            });
+        }
+    });
 });
 
 // Back to top button functionality
