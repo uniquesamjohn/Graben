@@ -16,7 +16,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css" href="css/">
     
     <style>
         /* Additional styles specific to about page */
@@ -36,12 +36,13 @@
         }
         
         .about-content {
-            margin-top: 50px;
+            margin-top: 25px;
         }
         
         .about-content h2 {
             color: #0B3D91;
             margin-bottom: 30px;
+            text-align: flex;
             font-size: 32px;
         }
         
@@ -358,18 +359,52 @@
                     <p>Nigeria Limited</p>
                 </div>
             </div>
-            
             <div class="mobile-menu-btn">
                 <i class="fas fa-bars"></i>
             </div>
-            
             <nav>
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="index.html#services">Services</a></li>
-                    <li><a href="index.html#projects">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li class="dropdown">
+                        <a href="#about" class="dropdown-toggle">About Us <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html">Who We are</a></li>
+                            <li><a href="about.html">Vision & Mission</a></li>
+                            <li><a href="about.html">Our Values</a></li>
+                            <li><a href="about.html">Our Team</a></li>
+                            <li><a href="about.html">Our Corporate Governance</a></li>
+                            <li><a href="about.html">Careers</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#services" class="dropdown-toggle">Our Services <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="supply-chain-management.html">Supply Chain Management</a></li>
+                            <li><a href="risk-management.html">Risk Management</a></li>
+                            <li><a href="geological-services.html">Geological Consulting</a></li>
+                            <li><a href="#assurance-advisory">Assurance & Advisory</a></li>
+                            <li><a href="#technical-manpower">Technical Manpower & Training Services</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#projects" class="dropdown-toggle">Sustainability <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#health-safety">Health & Safety</a></li>
+                            <li><a href="#environment">Environment</a></li>
+                            <li><a href="#communities">Communities</a></li>
+                            <li><a href="#governance">Governance</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#media" class="dropdown-toggle">Media <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#news-articles">News & Articles</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#projects">Our Projects</a></li>
+                    <li><a href="#graben-foundation">Graben Foundation</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -397,8 +432,9 @@
                 <div class="about-image">
                     <img src="images/about-company.jpg" alt="Graben Energy Nigeria Limited">
                 </div>
-                
-                <p>Our specialised services include:</p>
+
+            <div>
+                <p><b>Our specialised services include:</b>></p>
                 <ul>
                     <li>Procurement and supply of high-quality materials, consumables and equipment required for safe and reliable drilling, production of oil and gas, as well as renewable energy.</li>
                     <li>Provision of Procurement Buy House services.</li>
@@ -406,14 +442,17 @@
                     <li>Geological Consulting services: High Resolution Biostratigraphy (foraminifera, calcareous nannofossils and palynology), Sedimentology, Sequence Stratigraphy and Regional geological correlation and basin evaluation.</li>
                     <li>Geological samples administration, management and storage.</li>
                 </ul>
+        
                 
-                <p>Our oil-field services include:</p>
+                <p><b>Our oil-field services include:</b></p>
                 <ul>
                     <li>Well-site geology</li>
                     <li>Well-site biostratigraphy and biosteering</li>
                 </ul>
+            
+
                 
-                <p>We also have expertise in Environmental management services including:</p>
+                <p><b>We also have expertise in Environmental management services including:</b></p>
                 <ul>
                     <li>Ecological baseline studies</li>
                     <li>Environmental impact assessment (EIA) and monitoring</li>
@@ -421,8 +460,11 @@
                     <li>Pollution control and management advisory services</li>
                     <li>Waste management advisory services</li>
                 </ul>
-                
-                <p>Assurance & Advisory services: At Graben Energy Nigeria Limited, we also provide independent and objective third line Assurance and Advisory services in line with international standards.</p>
+            </div>
+
+            
+                <h2>Assurance & Advisory services</h2>
+                <p>At Graben Energy Nigeria Limited, we also provide independent and objective third line Assurance and Advisory services in line with international standards.</p>
                 
                 <p>Leveraging many years of Nigeria petroleum industry experience, Graben Energy provides internationally qualified, certified and competent technical manpower for our valued clients.</p>
                 
@@ -445,6 +487,7 @@
                     <h3>Our Vision</h3>
                     <p>To be the leading edge in oil and gas consultancy in Nigeria and Africa, recognized for our expertise, reliability, and commitment to excellence in all aspects of our operations.</p>
                 </div>
+            </div>
             </div>
         </div>
     </section>
